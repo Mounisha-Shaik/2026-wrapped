@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Introvert Who Chose to Show Up — 2026</title>
+<style>
+:root{--bg:#11121b;--panel:#202234;--gold:#e5c28f;--cream:#f6f0e8;--muted:#b9bacb}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#34304a 0,#11121b 42%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+main{max-width:850px;margin:auto;padding:28px 18px 60px}.eyebrow{font:600 12px Arial,sans-serif;letter-spacing:.16em;color:var(--gold)}
+.hero,.panel,.stat,.chapter{background:rgba(32,34,52,.92);border:1px solid #414153;border-radius:18px}
+.hero{padding:clamp(24px,6vw,56px);min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(135deg,rgba(17,18,27,.18),rgba(17,18,27,.95)),radial-gradient(ellipse at 75% 20%,#78634e 0,#39334a 28%,#202234 70%)}
+h1{font-size:clamp(38px,8vw,70px);line-height:.98;margin:18px 0;color:var(--cream);max-width:720px}
+h2{font-size:clamp(27px,5vw,40px);line-height:1.12;margin:8px 0 18px}h3{font-size:20px;margin:0;color:var(--gold)}
+.subtitle{font-size:clamp(18px,3vw,25px);font-style:italic;color:var(--gold);max-width:600px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0 36px}.stat{padding:18px}.num{font-size:38px;color:var(--gold);display:block}.stat small{font:13px Arial,sans-serif;color:var(--muted)}
+section{margin:34px 0}.panel{padding:clamp(20px,4vw,34px)}.muted{color:var(--muted);font:14px Arial,sans-serif}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.nav button,.controls button,.reveal{border:1px solid #66657a;background:transparent;color:var(--cream);padding:10px 14px;border-radius:999px;cursor:pointer;font:14px Arial,sans-serif}
+button:hover,button.active{background:var(--gold);color:#171722;border-color:var(--gold)}
+.quote{border-left:3px solid var(--gold);padding:8px 0 8px 18px;color:var(--gold);font-style:italic;font-size:20px;margin:24px 0}
+.controls{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:24px}.controls button:disabled{opacity:.35;cursor:not-allowed}
+.callout{background:#292438;border-radius:18px;padding:25px;margin-top:30px}.callout h2{color:var(--gold)}
+footer{text-align:center;margin:50px 0 10px;color:var(--gold);font-style:italic;font-size:23px}
+@media(min-width:620px){.stats{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">2026 · A PERSONAL YEAR IN REVIEW</div>
+    <h1>THE INTROVERT WHO CHOSE TO SHOW UP.</h1>
+    <div class="subtitle">She didn't become louder. She became braver.</div>
+    <p class="muted">A year of courage, unfamiliar rooms, unexpected people and becoming.</p>
+  </header>
+
+  <section class="stats" aria-label="Year highlights">
+    <div class="stat"><span class="num">3</span><small>Months of internship</small></div>
+    <div class="stat"><span class="num">4</span><small>Hackathon experiences</small></div>
+    <div class="stat"><span class="num">2</span><small>Ambassador roles</small></div>
+    <div class="stat"><span class="num">∞</span><small>Lessons and possibilities</small></div>
+  </section>
+
+  <section>
+    <div class="eyebrow">THE STORY, CHAPTER BY CHAPTER</div>
+    <p class="muted">Select a chapter to explore your journey.</p>
+    <nav class="nav" id="nav"></nav>
+    <article class="panel chapter" aria-live="polite">
+      <div class="eyebrow" id="tag"></div>
+      <h2 id="heading"></h2>
+      <p id="body"></p>
+      <div class="quote" id="quote"></div>
+      <div class="controls">
+        <span class="muted" id="counter"></span>
+        <div>
+          <button id="prev">Previous</button>
+          <button id="next">Next →</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="callout">
+    <div class="eyebrow">A LITTLE REMINDER</div>
+    <h2>Your greatest achievement wasn't a certificate.</h2>
+    <p>It was entering rooms you were unfamiliar with, starting conversations you were nervous about and giving yourself opportunities you once thought were difficult to reach.</p>
+    <button class="reveal" id="reveal">Reveal a message to yourself ♡</button>
+    <p id="message" class="quote" hidden>“Dear me, please never mistake being quiet for being incapable.”</p>
+  </section>
+
+  <section class="panel">
+    <div class="eyebrow">2027 · THE NEXT CHAPTER</div>
+    <h2>THE YEAR I CREATE OPPORTUNITIES.</h2>
+    <p>My next ambition is to build a club where students don't just attend events but actually learn how to build things, collaborate, interact, exchange ideas and create meaningful networks. I want to create opportunities for students who are still figuring themselves out — opportunities to learn by doing, meet mentors, connect with founders and grow together.</p>
+    <div class="quote">“I once searched for opportunities. Now I want to create them for others.”</div>
+  </section>
+  <footer>Still an introvert. Still growing. Still becoming.<br><span class="muted">END OF CHAPTER 2026 · BEGINNING OF EVERYTHING ELSE.</span></footer>
+</main>
+<script>
+const chapters = [
+["01 · THE GIRL BEFORE THE GROWTH","A world I knew. A world I didn't.","For most of my life, I was comfortable in my own little world. Girls' school, girls' college, familiar faces and familiar surroundings. I was an introvert — an introvert pro max, actually. Then I realised that the world I wanted to experience was much bigger than the world I was used to.","I didn't know how to face the world. But I knew I wanted to experience it."],
+["02 · SAYING YES","I started showing up.","Campus Ambassador at Student Forge. Event Ambassador. Three months as a Full Stack Developer intern at EvolvexSpace. Each opportunity pushed me into unfamiliar situations — meeting people, taking responsibility, communicating and learning how things work beyond the classroom. These were more than titles. They were little victories over hesitation.","I started doing things that the old me would have overthought a hundred times."],
+["03 · BUILDING AND LEARNING","Four hackathon experiences. Countless lessons.","Two national hackathons, one Google hackathon and one reverse hackathon. My first national hackathon took me all the way to the final round, where I received an appreciation certificate. Other experiences brought shortlisting and certificates too. I discovered the intensity of building ideas, working with teams, facing challenges and learning from people who think differently.","Not every experience needs a trophy to become an achievement."],
+["04 · MY TECHNICAL JOURNEY","More than just learning to code.","My three-month Full Stack Developer internship gave me practical exposure to development. I explored software and web technologies, worked on understanding how applications are built and continued developing my technical foundation. My academic and project interests also took me into traffic-flow modelling using differential equations, Java, DBMS, design engineering and innovation concepts. I became increasingly interested in turning ideas into things people can actually use.","I don't just want to know how technology works. I want to build with it."],
+["05 · CONNECTIONS AND GOODBYES","Some stayed. Some didn't.","I met founders, talented students, professionals and people with completely different perspectives. I gained valuable connections, networking opportunities and good friendships. But growth also came with a difficult side. Some friendships faded, some people didn't remain part of the journey, and I learned that not every connection is permanent. Still, I wouldn't erase the experiences.","Some people became memories. Some became connections. Some became lessons."],
+["06 · BEYOND THE COMFORT ZONE","I was nervous. I showed up anyway.","Moving from an all-girls educational environment into the wider professional and social world wasn't an effortless transition. New people, unfamiliar environments, conversations, networking and responsibilities were all things I had to learn to navigate. I didn't suddenly become outgoing. I simply learned that being an introvert doesn't mean I have to miss out on life.","My personality didn't change. My courage grew."],
+["07 · 2027 AND BEYOND","This time, I want to build a community.","My next ambition is to build a club where students don't just attend events but actually learn how to build things, collaborate, interact, exchange ideas and create meaningful networks. I want to create opportunities for students who are still figuring themselves out — opportunities to learn by doing, meet mentors, connect with founders and grow together.","I once searched for opportunities. Now I want to create them for others."],
+["08 · A NOTE TO MY FUTURE SELF","Look how far you came.","Dear future me, remember the girl who was hesitant to step into unfamiliar rooms? She became a Campus Ambassador, an Event Ambassador, completed an internship, participated in hackathons, met founders, made friends and started dreaming about building a community of her own. She didn't have everything figured out. But she kept trying. Please don't forget how much courage that took.","I was an introvert. I still am. And I'm proud of everything I did without having to stop being one."]
+];
+let current=0;
+const $=id=>document.getElementById(id);
+function render(){
+ const c=chapters[current];$("tag").textContent=c[0];$("heading").textContent=c[1];$("body").textContent=c[2];$("quote").textContent=c[3];$("counter").textContent=`CHAPTER ${current+1} / ${chapters.length}`;
+ $("prev").disabled=current===0;$("next").textContent=current===chapters.length-1?"Restart ↺":"Next →";
+ document.querySelectorAll("#nav button").forEach((b,i)=>b.classList.toggle("active",i===current));
+}
+chapters.forEach((c,i)=>{const b=document.createElement("button");b.textContent=String(i+1).padStart(2,"0");b.addEventListener("click",()=>{current=i;render()});$("nav").appendChild(b)});
+$("prev").addEventListener("click",()=>{if(current>0){current--;render()}});
+$("next").addEventListener("click",()=>{current=(current+1)%chapters.length;render()});
+$("reveal").addEventListener("click",()=>{const m=$("message");m.hidden=!m.hidden;$("reveal").textContent=m.hidden?"Reveal a message to yourself ♡":"Hide message"});
+render();
+</script>
+</body>
+</html>
